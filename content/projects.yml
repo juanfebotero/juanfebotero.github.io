@@ -6,6 +6,18 @@
 #             of the start year (TRM for COP, ECB reference rate for EUR), rounded to the nearest thousand.
 # area: security | smartgrid | virtualization | iot | education  (used for filtering)
 # ------------------------------------------------------------
+- code: FRIDA-8267
+  title: Gestión Autónoma de Redes WAN por Intención basada en Large Action Model local para operadores Latinoamericanos
+  start: 2026-11
+  end: 2027-10
+  role: co
+  funder: LACNIC · Convocatoria FRIDA 2026
+  pi: Luis Alejandro Fletscher Bocanegra
+  area: virtualization
+  partners:
+  - LACNIC
+  - Somos Networks Colombia S.A.S.
+  source: proposal
 - code: '101324075'
   title: 'QC3AI-LA: Developing quantum computing capabilities for cybersecurity and artificial intelligence for Latin America'
   start: 2026-10
